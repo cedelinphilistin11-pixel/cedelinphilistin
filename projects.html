@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cedelin PHILISTIN - Projets</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Cedelin PHILISTIN</h1>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="projects.html" class="active">Mes projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section-projets" id="mesprojets">
+            <div class="section-content section-projets-header">
+                <h2>MES PROJETS</h2>
+            </div>
+            <figure class="hero-image">
+                <img src="Assets/projet-uiux.png" alt="développement d'un UI/UX design" />
+                <figcaption>Projet 1 : le développement d'un UI/UX design pour une organisation, dans le cadre de la mise en forme d'un wireframe, pour la creation d'un site web.</figcaption>
+            </figure>
+            <figure class="hero-image">
+                <img src="Assets/WhatsApp%20Image%202024-04-09%20at%2017.44.14_f2a2f211.jpg" alt="développement d'un UI/UX design" />
+                <figcaption>Projet 2 : gestion des données pour une organisation nationale, travaillant dans la sensibilisation, la protection de l'enfant et l'education de base non formelle.</figcaption>
+            </figure>
+            <figure class="hero-image">
+                <img src="Assets/Screenshot%202026-07-07%20095958.png" alt="développement d'un UI/UX design" />
+                <figcaption>Projet 3 : mise en place d'un système de gestion de contenu pour direction médias, une institution specialisee dans la diffusion des information.</figcaption>
+            </figure>
+        </section>
+
+        <section id="contact" class="section-contact">
+            <div class="section-content">
+                <h2>CONTACT</h2>
+                <p>Envie de collaborer ? Remplissez le formulaire ci-dessous et je vous répondrai rapidement.</p>
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse e-mail</label>
+                        <input type="email" id="email" name="email" placeholder="votre@exemple.com" required>
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet" required></textarea>
+                        <span class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="button-group">
+                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                    </div>
+                    <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+                    <a id="retourAccueil" href="./index.html" class="btn btn-secondary" style="display:none; margin-top:16px;">Retour à l’accueil</a>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Cedelin PHILISTIN, le developpeur.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
